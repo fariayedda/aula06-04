@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Previsão de Salário com IA</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>💼 Previsão de Salário com IA</h1>
+        <p>Digite os anos de experiência para prever o salário estimado</p>
+        
+        <div class="input-group">
+            <input type="number" id="anosExperiencia" placeholder="Ex: 5" min="0">
+            <button onclick="treinarEPrever()">Prever Salário</button>
+        </div>
+
+        <div class="status-box">
+            <div id="status">Status: Aguardando...</div>
+        </div>
+        <div class="result-box">
+            <div id="resultado">Digite os anos de experiência e clique em "Prever Salário"</div>
+        </div>
+
+        <h3>Dados de Treino:</h3>
+        <ul>
+            <li>1 ano → R$ 30.000</li>
+            <li>2 anos → R$ 36.000</li>
+            <li>3 anos → R$ 42.000</li>
+            <li>4 anos → R$ 48.000</li>
+            <li>5 anos → R$ 54.000</li>
+        </ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
